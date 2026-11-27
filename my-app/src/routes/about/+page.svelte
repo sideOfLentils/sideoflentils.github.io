@@ -10,7 +10,7 @@
         or C to communicate with other systems over a network using OpenMP and MPI, the possibilities are endless. 
     </p>
     <p>
-        Right now, I'm working towards becoming a software engineer 
+        Right now, I'm working as a lead instructor at Mathnasium
         while expanding my knowledge of front-end web development with the creation of this portfolio website. 
     </p>
     <p>
