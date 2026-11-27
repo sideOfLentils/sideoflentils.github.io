@@ -8,9 +8,6 @@
             David Condroski
             <br/>
             <br/>
-            Aspiring
-            Software Engineer
-            <br/>
             UIUC BS/MCS Graduate
             
         </div>
